@@ -18,4 +18,4 @@
 | 16 | Software deve permitir excluir todas informações de cadastro| RF| 14| Médio| Médio| Baixo|
 | 17 | Software deve ter sugestão para usuário fazer cadastro | RF| -| Médio| Médio| Baixo|
 | 18 | Software possuirá um sistema de login| RF| 14| Médio| Médio| Baixo|
-| 19 | Software deve ter suporte de chat para comunicação entre cliente e estabelecimento | RF| -| Médio| Baixo| Baixo|
+| 19 | Software deve ter botão que leva cliente a comunicação entre a empresa | RF| -| Médio| Baixo| Baixo|
