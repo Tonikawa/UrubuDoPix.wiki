@@ -27,5 +27,8 @@
 | 25 | Software deve ter opção de pedir pedidos recentes| RF| -| Médio| Baixo| Baixo|
 | 26 | Software deve ter botão que leva cliente a comunicação/contato entre a empresa | RF| -| Baixo| Baixo| Baixo|
 | -| Software deve ter acompanhamento da entrega em tempo real | RF| -| Alto| -| -|
+------------------------------
+A serem discutidos...
+| ------------------- | --------- | ------------- | ------------ | ------- | ---------- | ----- |
 | -| Software deve ter sistema de contato direto com o entregador do pedido | RF| -| Médio| -| -|
 | -| Software deve ser multiplataforma, não apenas para celular | RF| -| Alto| -| -|
