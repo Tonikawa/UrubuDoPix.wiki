@@ -29,6 +29,6 @@
 
 ---------------------------------------
 Requisitos a serem discutidos 
-| Software deve ter acompanhamento da entrega em tempo real | RF| -| Alto| -| -|
-| Software deve ter sistema de contato direto com o entregador do pedido | RF| -| Médio| -| -|
-| Software deve ser multiplataforma, não apenas para celular | RF| -| Alto| -| -|
+| - | Software deve ter acompanhamento da entrega em tempo real | RF| -| Alto| -| -|
+| - | Software deve ter sistema de contato direto com o entregador do pedido | RF| -| Médio| -| -|
+| - | Software deve ser multiplataforma, não apenas para celular | RF| -| Alto| -| -|
