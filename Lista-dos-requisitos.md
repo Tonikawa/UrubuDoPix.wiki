@@ -26,10 +26,10 @@
 | 24 | Software deve calcular o tempo estimado de entrega e mostrar para o cliente | RF| -| Médio| Baixo| Baixo|
 | 25 | Software deve ter opção de pedir pedidos recentes| RF| -| Médio| Baixo| Baixo|
 | 26 | Software deve ter botão que leva cliente a comunicação/contato entre a empresa | RF| -| Baixo| Baixo| Baixo|
-| -| Software deve ter acompanhamento da entrega em tempo real | RF| -| Alto| -| -|
 ------------------------------
 A serem discutidos...
 | Número do Requisito | Descrição | Classificação | Dependências | Esforço | Relevância | Risco |
 | ------------------- | --------- | ------------- | ------------ | ------- | ---------- | ----- |
 | -| Software deve ter sistema de contato direto com o entregador do pedido | RF| -| Médio| -| -|
 | -| Software deve ser multiplataforma, não apenas para celular | RF| -| Alto| -| -|
+| -| Software deve ter acompanhamento da entrega em tempo real | RF| -| Alto| -| -|
