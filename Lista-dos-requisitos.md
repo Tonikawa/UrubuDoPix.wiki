@@ -13,7 +13,7 @@
 | 11 | Software deve ter suporte para pagamentos via Pix| RF| 9| Médio| Médio| Médio |
 | 12 | Sistema deve possuir suporte de comunicação com API de localização do cliente| RF| -| Alto| Alto| Médio|
 | 13 | Sistema deve verificar se a localização do cliente é valida para entrega| RF| 12| Alto| Alto| Alto|
-| 14 | Sistema deve possibilitar cliente de escolher um ponto de entrega, não sendo necessariamente um local| RF| -| Médio| Médio| Médio|
+| 14 | Sistema deve possibilitar cliente de escolher um ponto de entrega| RF| -| Médio| Médio| Médio|
 | 15 | Software deve ter um sistema de divulgação de promoções e eventos | RF| -| Baixo| Médio| Baixo|
 | 16 | Software deve ter um sistema de "observação" do pedido | RF| -| Baixo| Médio| Baixo|
 | 17 | Software deve ter uma barra de pesquisa para os itens do cardápio | RF| -| Grande| Média| Baixo|
